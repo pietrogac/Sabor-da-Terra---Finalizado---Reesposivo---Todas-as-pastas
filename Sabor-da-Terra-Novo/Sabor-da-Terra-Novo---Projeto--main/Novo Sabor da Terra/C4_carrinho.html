@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="carrinho.css">
+    <title>Sabor da Terra - Carrinho</title>
+</head>
+
+<body>
+    <header class="cabecalho-principal">
+        <div class="conteudo-cabecalho">
+            <div class="icone-voltar"><a href="entrega.html" style="color: white; text-decoration: none;">🡠</a></div>
+            <img src="Imagens/tudo/logo/logo-removebg-preview.png" alt="Sabor da Terra" class="logotipo">
+            <div class="icone-carrinho">🛒</div>
+        </div>
+    </header>
+
+    <main class="recipiente">
+        <div class="cabecalho-checkout">
+            <h1 class="titulo-pagina">Seu Carrinho:</h1>
+            <div class="indicador-etapas">
+                <div class="etapa">
+                    <span class="rotulo-etapa">Carrinho</span>
+                    <div class="icone-etapa">1 🛒</div>
+                </div>
+                <div class="linha-etapa"></div>
+                <div class="etapa">
+                    <span class="rotulo-etapa">Dados Pessoais</span>
+                    <div class="icone-etapa">2 👤</div>
+                </div>
+                <div class="linha-etapa"></div>
+                <div class="etapa">
+                    <span class="rotulo-etapa">Entrega</span>
+                    <div class="icone-etapa">3 🚚</div>
+                </div>
+                <div class="linha-etapa"></div>
+                <div class="etapa ativa">
+                    <span class="rotulo-etapa">Pagamento</span>
+                    <div class="icone-etapa">4 💳</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="layout-pagamento">
+            <section class="secao-entrega-resumo">
+                <div class="conteudo-secao">
+                    <h2 class="titulo-secao">
+                        <span class="icone-secao">🚚</span>
+                        Entrega
+                    </h2>
+                    
+                    <div class="info-linha">
+                        <strong>CEP</strong>
+                        <p id="displayCEP">-</p>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr; gap: 10px;">
+                        <div class="info-linha">
+                            <strong>Endereço de Entrega</strong>
+                        </div>
+                        <div class="info-linha">
+                            <strong>Rua</strong>
+                            <p id="displayRua">-</p>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 15px;">
+                            <div class="info-linha">
+                                <strong>Bairro</strong>
+                                <p id="displayBairro">-</p>
+                            </div>
+                            <div class="info-linha">
+                                <strong>Número</strong>
+                                <p id="displayNumero">-</p>
+                            </div>
+                        </div>
+                        <div class="info-linha">
+                            <strong>Complemento</strong>
+                            <p id="displayComplemento">-</p>
+                        </div>
+                        <div class="info-linha">
+                            <strong>Destinatário</strong>
+                            <p id="displayDestinatario">-</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="secao-dados-resumo">
+                <div class="conteudo-secao">
+                    <h2 class="titulo-secao">
+                        <span class="icone-secao">👤</span>
+                        Dados Pessoais
+                    </h2>
+                    
+                    <div class="info-linha">
+                        <strong>Primeiro Nome</strong>
+                        <p id="displayPrimeiroNome">-</p>
+                    </div>
+                    <div class="info-linha">
+                        <strong>Último Nome</strong>
+                        <p id="displayUltimoNome">-</p>
+                    </div>
+                    <div class="info-linha">
+                        <strong>CPF</strong>
+                        <p id="displayCPF">-</p>
+                    </div>
+                    <div class="info-linha">
+                        <strong>Telefone</strong>
+                        <p id="displayTelefone">-</p>
+                    </div>
+                </div>
+            </aside>
+
+            <aside class="barra-lateral">
+                <div class="cartao-informacao">
+                    <div class="circulo-icone vermelho">!</div>
+                    <p>Produtos que precisam ser pesados podem ter variação de preço final do seu pedido.</p>
+                </div>
+
+                <div class="cartao-resumo">
+                    <h3>Resumo da sua compra</h3>
+                    <div class="linha-resumo">
+                        <span>Subtotal</span>
+                        <span class="valor-subtotal">R$ 0,00</span>
+                    </div>
+                    <div class="linha-resumo">
+                        <span>Entrega</span>
+                        <span class="valor-entrega">R$ 13,50</span>
+                    </div>
+                    <div class="linha-resumo borda-inferior">
+                        <span>Taxa de Serviço</span>
+                        <span class="valor-servico">R$ 10,00</span>
+                    </div>
+                    <div class="total-resumo">
+                        <span>Total</span>
+                        <span class="valor-total">R$ 0,00</span>
+                    </div>
+                </div>
+
+                <div class="cartao-cupom">
+                    <h3>Cupom de Desconto</h3>
+                    <div class="input-cupom-container">
+                        <input type="text" class="campo-cupom" id="inputCupom" placeholder="Digite seu cupom">
+                        <button class="botao-aplicar-cupom" id="btnAplicarCupom">Aplicar</button>
+                    </div>
+                    <div class="mensagem-cupom" id="mensagemCupom"></div>
+                    <div class="cupom-aplicado" id="cupomAplicado" style="display: none;">
+                        <div class="info-cupom">
+                            <span class="icone-cupom">🎟️</span>
+                            <span class="texto-cupom">Cupom <strong id="nomeCupom"></strong> aplicado!</span>
+                        </div>
+                        <button class="botao-remover-cupom" id="btnRemoverCupom">✕</button>
+                    </div>
+                </div>
+
+                <a href="sobre.html"><button class="botao-finalizar" id="btnFinalizar">Finalizar</button></a>
+            </aside>
+        </div>
+
+        <section class="secao-pagamento">
+            <div class="conteudo-secao">
+                <h2 class="titulo-secao">
+                    <span class="icone-secao">💳</span>
+                    Pagamento
+                </h2>
+
+                <div class="opcao-pagamento-visual">
+                    <div class="icone-pagamento">
+                        <span>❖</span>
+                        Pix
+                    </div>
+                </div>
+
+                <div class="opcao-pagamento-visual">
+                    <div class="icone-pagamento">
+                        <span>💳</span>
+                        Cartão de Crédito
+                    </div>
+                </div>
+
+                <div class="opcao-pagamento-visual">
+                    <div class="icone-pagamento">
+                        <span>💵</span>
+                        Dinheiro na Entrega
+                    </div>
+                </div>
+
+                <p style="text-align: center; color: #666; margin-top: 20px; font-size: 0.95rem;">
+                    Escolha a forma de pagamento na finalização do pedido
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-contato">
+            <strong>Sabor da Terra</strong>
+            <p>(34) 98378-7346<br>
+            <a href="mailto:SaborDaTerra@gmail.com">SaborDaTerra@gmail.com</a></p>
+        </div>
+
+        <div class="rodape-politicas">
+            <ul>
+                <li><a href="privacidade.html">Política de Privacidade</a></li>
+                <li><a href="acessibilidade.html">Declaração de acessibilidade</a></li>
+                <li><a href="termos.html">Termos e Condições</a></li>
+                <li><a href="reembolso.html">Política de Reembolso</a></li>
+                <li><a href="envio.html">Política de Envio</a></li>
+            </ul>
+        </div>
+
+        <div class="rodape-direitos">
+            <p>© 2025 Sabor-da-Terra. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

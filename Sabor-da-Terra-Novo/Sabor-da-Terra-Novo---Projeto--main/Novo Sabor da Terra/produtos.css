@@ -1,0 +1,871 @@
+/* ============================
+   ESTILOS GERAIS DO CORPO
+   ============================ */
+body {
+    background-color: #fdfaf5;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h1 {
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 28px;
+    margin-bottom: 60px;
+    color: #333;
+}
+
+h1 strong {
+    font-weight: bold;
+    color: #0f3a11;
+}
+
+/* ============================
+   CABEÇALHO
+   ============================ */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #0f3a11;
+    padding: 10px 40px;
+    color: #fff9c4;
+    font-family: sans-serif;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-area img {
+    width: 100px;
+    height: auto;
+}
+
+.logo-area p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff9c4;
+}
+
+nav ul {
+    display: flex;
+    gap: 70px;
+    list-style: none;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #fff9c4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.icones-usuario {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.icones-usuario i {
+    font-size: 27px;
+    color: #fff9c4;
+    cursor: pointer;
+}
+
+/* ============================
+   ABA LATERAL DE FAVORITOS
+   ============================ */
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -380px;
+    width: 350px;
+    height: 100%;
+    background-color: #3b2314;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.3);
+    padding: 20px;
+    box-sizing: border-box;
+    transition: right 0.4s ease;
+    z-index: 2000;
+    overflow-y: auto;
+}
+
+.sidebar.open {
+    right: 0 !important;
+}
+
+.close-sidebar {
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    position: absolute;
+    top: 15px;
+    left: 20px;
+}
+
+.sidebar-header {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.sidebar-header i {
+    color: #fff;
+    font-size: 50px;
+}
+
+#favoritesList {
+    list-style: none;
+    padding: 0;
+}
+
+.favorite-item {
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.favorite-item img {
+    width: 60px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.item-info {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-name {
+    font-size: 13px;
+    font-weight: bold;
+    color: #333;
+    max-width: 150px;
+}
+
+.item-price {
+    background-color: #2a1a0f;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.remove-btn {
+    color: #d32f2f;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* ============================
+   SEÇÕES DE CATEGORIA
+   ============================ */
+.categoria {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 70px;
+    align-items: flex-start;
+}
+
+.decorativo {
+    flex: 0 0 70px;
+}
+
+.decorativo img {
+    width: 50px;
+    height: auto;
+}
+
+.cabecalho-categoria {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+.cabecalho-categoria h2 {
+    font-family: sans-serif;
+    font-size: 24px;
+    margin: 0;
+    color: #0f3a11;
+}
+
+.cabecalho-categoria .descricao {
+    font-family: serif;
+    font-style: italic;
+    color: #666;
+    margin: 0 0 0 15px;
+    font-size: 18px;
+    flex-grow: 1;
+}
+
+.btn-seta {
+    font-size: 20px;
+    color: #333;
+    border: 1px solid #ccc;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.btn-seta:hover {
+    background: #0f3a11;
+    color: white;
+}
+
+/* ============================
+   CARROSSEL DE PRODUTOS
+   ============================ */
+.carrossel-viewport {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 20px 0;
+}
+
+.carrossel-track {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease-in-out;
+    will-change: transform;
+}
+
+.card-produto {
+    flex: 0 0 calc(25% - 15px);
+    min-width: 250px;
+    box-sizing: border-box;
+    position: relative;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-produto:hover {
+    transform: translateY(-5px);
+}
+
+.card-produto img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card-produto h3 {
+    font-family: sans-serif;
+    font-size: 15px;
+    margin: 0 0 10px 0;
+    color: #333;
+    min-height: 36px;
+}
+
+.card-produto p {
+    font-family: sans-serif;
+    font-size: 13px;
+    color: #777;
+    margin: 2px 0;
+}
+
+.preco-promocional {
+    font-size: 20px !important;
+    font-weight: bold;
+    color: #000 !important;
+    margin-top: 10px !important;
+}
+
+.desconto {
+    background-color: #0f3a11;
+    color: #fff9c4;
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+.preco-normal {
+    text-decoration: none;
+    font-size: 13px !important;
+}
+
+.controles {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-prev, .btn-next {
+    background: white;
+    border: 1px solid #ccc;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.btn-prev:hover, .btn-next:hover {
+    background: #0f3a11;
+    color: white;
+}
+
+/* Botão de Carrinho */
+.btn-carrinho {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background: white;
+    border: 1px solid #0f3a11;
+    color: #0f3a11;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.btn-carrinho:hover {
+    background: #0f3a11;
+    color: #fff;
+}
+
+/* Botão de Favorito */
+.btn-favorito {
+    position: absolute;
+    bottom: 15px;
+    right: 60px;
+    background: white;
+    border: 1px solid #c62828;
+    color: #c62828;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-favorito:hover {
+    background: #fff0f0;
+    transform: scale(1.1);
+}
+
+.btn-favorito.ativo {
+    background: #e74c3c;
+    color: white;
+    border-color: #e74c3c;
+}
+
+.btn-favorito.ativo i {
+    font-weight: 900;
+}
+
+.tag-novidade {
+    position: absolute;
+    top: 25px;
+    left: 15px;
+    background: #c62828;
+    color: white;
+    padding: 3px 10px;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+/* ============================
+   ABA LATERAL DE FAVORITOS (VERSÃO MAIOR)
+   ============================ */
+#favoritesSidebar {
+    position: fixed;
+    top: 0;
+    right: -450px;
+    width: 450px;
+    height: 100vh;
+    background: white;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+    transition: right 0.3s ease;
+    z-index: 9999;
+    overflow-y: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+#favoritesSidebar.open {
+    right: 0;
+}
+
+.header-favoritos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #0f3a11;
+    color: white;
+    flex-shrink: 0;
+    z-index: 10;
+}
+
+.header-favoritos h3 {
+    margin: 0;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#closeSidebar {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+#closeSidebar:hover {
+    background: rgba(255,255,255,0.2);
+    transform: rotate(90deg);
+}
+
+#favoritesList {
+    padding: 15px;
+    list-style: none;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.favorite-item {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    transition: 0.3s;
+    position: relative;
+}
+
+.favorite-item:hover {
+    background: #f9f9f9;
+}
+
+.item-img-container {
+    flex-shrink: 0;
+}
+
+.item-img-container img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* ============================
+   RODAPÉ
+   ============================ */
+.rodape {
+    background: #faf1e3;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    color: #5c1e1e;
+    font-family: serif;
+    margin-top: 60px;
+}
+
+.rodape-contato strong {
+    font-size: 20px;
+}
+
+.rodape-contato p,
+.rodape-politicas ul,
+.rodape-direitos p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.rodape-politicas ul {
+    list-style: square;
+    padding-left: 20px;
+}
+
+.rodape-politicas ul li {
+    margin-bottom: 4px;
+}
+
+.rodape a {
+    color: #5c1e1e;
+    text-decoration: none;
+}
+
+.rodape a:hover {
+    text-decoration: underline;
+}
+
+.rodape-direitos {
+    font-size: 13px;
+    white-space: nowrap;
+    margin-top: 10px;
+}
+
+/* ============================
+   RESPONSIVIDADE - TABLETS
+   ============================ */
+@media (max-width: 1024px) {
+    /* Header */
+    header {
+        padding: 10px 20px;
+    }
+    
+    nav ul {
+        gap: 30px;
+        font-size: 16px;
+    }
+    
+    .icones-usuario {
+        gap: 30px;
+    }
+    
+    .icones-usuario i {
+        font-size: 24px;
+    }
+    
+    /* Main */
+    main {
+        padding: 30px 15px;
+    }
+    
+    h1 {
+        font-size: 24px;
+        margin-bottom: 40px;
+    }
+    
+    /* Categoria */
+    .decorativo {
+        flex: 0 0 50px;
+    }
+    
+    .decorativo img {
+        width: 40px;
+    }
+    
+    .cabecalho-categoria h2 {
+        font-size: 20px;
+    }
+    
+    .cabecalho-categoria .descricao {
+        font-size: 16px;
+        margin-left: 10px;
+    }
+    
+    /* Carrossel - 2 cards */
+    .card-produto {
+        flex: 0 0 calc(50% - 10px);
+        min-width: 200px;
+    }
+    
+    /* Sidebar */
+    #favoritesSidebar {
+        width: 380px;
+        right: -380px;
+    }
+    
+    /* Rodapé */
+    .rodape {
+        padding: 20px;
+        gap: 20px;
+    }
+}
+
+/* ============================
+   RESPONSIVIDADE - MOBILE
+   ============================ */
+@media (max-width: 768px) {
+    /* Header */
+    header {
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+    
+    .logo-area {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .logo-area img {
+        width: 80px;
+    }
+    
+    .logo-area p {
+        font-size: 16px;
+    }
+    
+    nav {
+        width: 100%;
+    }
+    
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+        font-size: 14px;
+        flex-wrap: wrap;
+    }
+    
+    .icones-usuario {
+        gap: 25px;
+    }
+    
+    .icones-usuario i {
+        font-size: 22px;
+    }
+    
+    /* Main */
+    main {
+        padding: 20px 10px;
+    }
+    
+    h1 {
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+    
+    /* Categoria */
+    .categoria {
+        margin-bottom: 50px;
+    }
+    
+    .decorativo {
+        display: none;
+    }
+    
+    .cabecalho-categoria {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .cabecalho-categoria h2 {
+        font-size: 18px;
+    }
+    
+    .cabecalho-categoria .descricao {
+        font-size: 14px;
+        margin: 0;
+    }
+    
+    .controles {
+        margin-top: 10px;
+    }
+    
+    .btn-prev, .btn-next, .btn-seta {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+    
+    /* Cards */
+    .card-produto {
+        flex: 0 0 calc(100% - 10px);
+        min-width: auto;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .card-produto img {
+        height: 200px;
+    }
+    
+    .card-produto h3 {
+        font-size: 14px;
+    }
+    
+    .preco-promocional {
+        font-size: 18px !important;
+    }
+    
+    /* Sidebar */
+    .sidebar {
+        width: 100%;
+        right: -100%;
+    }
+    
+    #favoritesSidebar {
+        width: 100%;
+        right: -100%;
+    }
+    
+    .header-favoritos h3 {
+        font-size: 16px;
+    }
+    
+    .item-img-container img {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .item-name {
+        font-size: 13px;
+    }
+    
+    /* Rodapé */
+    .rodape {
+        flex-direction: column;
+        gap: 25px;
+        padding: 20px 15px;
+    }
+    
+    .rodape-contato,
+    .rodape-politicas,
+    .rodape-direitos {
+        width: 100%;
+    }
+    
+    .rodape-contato strong {
+        font-size: 18px;
+    }
+    
+    .rodape-direitos {
+        white-space: normal;
+        text-align: center;
+    }
+}
+
+/* ============================
+   RESPONSIVIDADE - MOBILE PEQUENO
+   ============================ */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 18px;
+    }
+    
+    .logo-area img {
+        width: 70px;
+    }
+    
+    .logo-area p {
+        font-size: 14px;
+    }
+    
+    nav ul {
+        font-size: 12px;
+        gap: 10px;
+    }
+    
+    .icones-usuario i {
+        font-size: 20px;
+    }
+    
+    .cabecalho-categoria h2 {
+        font-size: 16px;
+    }
+    
+    .cabecalho-categoria .descricao {
+        font-size: 13px;
+    }
+    
+    .card-produto {
+        padding: 12px;
+    }
+    
+    .card-produto img {
+        height: 180px;
+    }
+    
+    .btn-carrinho,
+    .btn-favorito {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .btn-favorito {
+        right: 55px;
+    }
+    
+    .rodape-contato strong {
+        font-size: 16px;
+    }
+    
+    .rodape-contato p,
+    .rodape-politicas ul,
+    .rodape-direitos p {
+        font-size: 13px;
+    }
+}
+
+/* ============================
+   AJUSTES PARA LANDSCAPE MOBILE
+   ============================ */
+@media (max-height: 500px) and (orientation: landscape) {
+    header {
+        padding: 8px 15px;
+    }
+    
+    .logo-area img {
+        width: 60px;
+    }
+    
+    nav ul {
+        gap: 10px;
+    }
+    
+    main {
+        padding: 15px 10px;
+    }
+    
+    h1 {
+        margin-bottom: 20px;
+    }
+    
+    .card-produto img {
+        height: 150px;
+    }
+}

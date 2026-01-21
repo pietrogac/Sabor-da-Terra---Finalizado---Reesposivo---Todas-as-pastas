@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="produtos.css">
+    <title>Sabor da Terra - Produtos</title>
+</head>
+<body>
+    <header>
+        <!-- Área da logo -->
+        <div class="logo-area">
+            <img src="Imagens/tudo/logo/logo-removebg-preview.png" alt="Logo_Sabor_da_Terra">
+            <p>Sabor da Terra</p>
+        </div>
+
+        <!-- Menu de navegação -->
+        <nav>
+            <ul>
+            <li><a href="sobre.html">Sobre-Nós</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="contatos.html">Contatos</a></li>
+            </ul>
+        </nav>
+
+        <!-- Ícones de carrinho, favoritos e login com links -->
+        <div class="icones-usuario">
+            <!-- Carrinho continua normal -->
+            <a href="C1_carrinho.html" title="Carrinho">
+                <i class="fas fa-shopping-cart"></i>
+            </a>
+
+            <!-- Ícone de favoritos agora abre a aba lateral -->
+            <a href="#" id="toggleSidebar" title="Favoritos">
+                <i class="fas fa-heart"></i>
+            </a>
+
+            <!-- Login continua normal -->
+            <a href="login.html" title="Login">
+                <i class="fas fa-user"></i>
+            </a>
+        </div>
+    </header>
+    <main>
+        <div>
+            <h1>Descubra nossos <strong>corredores:</strong></h1>
+        </div>
+        <!-- ============================
+        SEÇÃO DE GELEIAS
+        ============================ -->
+        <section class="categoria categoria-geleias">
+        
+        <!-- Elemento decorativo -->
+        <div class="decorativo">
+            <img src="Imagens/tudo/imagens categorias/categoria-1.png" alt="Categoria 01">
+        </div>
+
+        <!-- Cabeçalho -->
+        <div class="cabecalho-categoria">
+            <div class="info">
+                <h2>Geleias</h2>
+                <p class="descricao">Brilhantes, consistentes e aromáticas</p>
+            </div>
+
+            <!-- Controles do carrossel -->
+            <div class="controles">
+                <button class="btn-prev" id="btnPrevGeleias"><i class="fas fa-arrow-left"></i></button>
+                <button class="btn-next" id="btnNextGeleias"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+
+        <!-- Faixa do carrossel -->
+        <div class="carrossel-viewport">
+            <div class="carrossel-track" id="trackGeleias">
+                <!-- Produto 1 -->
+                <div class="card-produto"
+                    data-nome="Geleia Orgânica de Amora Silvestre 280g"
+                    data-descricao="A partir de 3 unid. ou R$ 33,99 / cada"
+                    data-preco="R$ 28,90"
+                    data-desconto="-15%"
+                    data-imagem="Imagens/tudo/imagens geleias/1.png">
+                <img src="Imagens/tudo/imagens geleias/1.png" alt="Geleia Orgânica de Amora Silvestre">
+                <h3>Geleia Orgânica de Amora Silvestre 280g</h3>
+                <p>A partir de 3 unid.</p>
+                <p class="preco-promocional">R$ 28,90 <span class="desconto">-15%</span></p>
+                <p class="preco-normal">ou R$ 33,99 / cada</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="card-produto"
+                    data-nome="Compota em Calda 600g"
+                    data-descricao="Leve 2 por ou R$ 34,50 / cada"
+                    data-preco="R$ 29,90"
+                    data-imagem="Imagens/tudo/imagens geleias/2.png">
+                <img src="Imagens/tudo/imagens geleias/2.png" alt="Compota em calda">
+                <h3>Compota em Calda 600g</h3>
+                <p>Leve 2 por</p>
+                <p class="preco-promocional">R$ 29,90</p>
+                <p class="preco-normal">ou R$ 34,50 / cada</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="card-produto"
+                    data-nome="Compota de Ameixa Vermelha em Calda 600g"
+                    data-descricao="A partir de 3 unid. ou R$ 28,50 / cada"
+                    data-preco="R$ 24,90"
+                    data-desconto="-12%"
+                    data-imagem="Imagens/tudo/imagens geleias/3.png">
+                <img src="Imagens/tudo/imagens geleias/3.png" alt="Compota de Ameixa Vermelha em Calda">
+                <h3>Compota de Ameixa Vermelha em Calda 600g</h3>
+                <p>A partir de 3 unid.</p>
+                <p class="preco-promocional">R$ 24,90 <span class="desconto">-12%</span></p>
+                <p class="preco-normal">ou R$ 28,50 / cada</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="card-produto"
+                    data-nome="Geleia Artesanal de Laranja com Raspa 240g"
+                    data-descricao="A partir de 3 unid. ou R$ 23,90 / cada"
+                    data-preco="R$ 21,50"
+                    data-desconto="-10%"
+                    data-imagem="Imagens/tudo/imagens geleias/4.png">
+                <img src="Imagens/tudo/imagens geleias/4.png" alt="Geleia Artesanal de Laranja com Raspa">
+                <h3>Geleia Artesanal de Laranja com Raspa 240g</h3>
+                <p>A partir de 3 unid.</p>
+                <p class="preco-promocional">R$ 21,50 <span class="desconto">-10%</span></p>
+                <p class="preco-normal">ou R$ 23,90 / cada</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+                <!-- Produto 5 -->
+                <div class="card-produto"
+                    data-nome="Geleia de Morango Ácida (250g)"
+                    data-descricao="Combo 2 unidades"
+                    data-preco="R$ 14,00"
+                    data-desconto="-7%"
+                    data-imagem="imagens/morango.png">
+                <img src="Imagens/tudo/imagens geleias/5.jpg" alt="Geleia de Morango Ácida">
+                <h3>Geleia de Morango Ácida (250g)</h3>
+                <p>Combo 2 unidades</p>
+                <p class="preco-promocional">R$ 26,04 <span class="desconto">-7%</span></p>
+                <p class="preco-normal">R$ 14,00 / unidade</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+                <!-- Produto 6 -->
+                <div class="card-produto"
+                    data-nome="Geleia de Manga Tropical (250g)"
+                    data-descricao="Combo 2 unidades"
+                    data-preco="R$ 16,00"
+                    data-desconto="-6%"
+                    data-imagem="imagens/manga.png">
+                <img src="Imagens/tudo/imagens geleias/6.jpg" alt="Geleia de Manga Tropical">
+                <h3>Geleia de Manga Tropical (250g)</h3>
+                <p>Combo 2 unidades</p>
+                <p class="preco-promocional">R$ 30,08 <span class="desconto">-6%</span></p>
+                <p class="preco-normal">R$ 16,00 / unidade</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+                <!-- Produto 7 -->
+                <div class="card-produto"
+                    data-nome="Geleia de Abacaxi com Hortelã (250g)"
+                    data-descricao="Combo 2 unidades"
+                    data-preco="R$ 17,00"
+                    data-desconto="-6%"
+                    data-imagem="imagens/abacaxi.png">
+                <img src="Imagens/tudo/imagens geleias/7.jpg" alt="Geleia de Abacaxi com Hortelã">
+                <h3>Geleia de Abacaxi com Hortelã (250g)</h3>
+                <p>Combo 2 unidades</p>
+                <p class="preco-promocional">R$ 31,96 <span class="desconto">-6%</span></p>
+                <p class="preco-normal">R$ 17,00 / unidade</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+                <!-- Produto 8 -->
+                <div class="card-produto"
+                    data-nome="Geleia de Pêssego Adocicado (250g)"
+                    data-descricao="Combo 2 unidades"
+                    data-preco="R$ 18,00"
+                    data-desconto="-6%"
+                    data-imagem="imagens/pessego.png">
+                <img src="Imagens/tudo/imagens geleias/8.jpg" alt="Geleia de Pêssego Adocicado">
+                <h3>Geleia de Pêssego Adocicado (250g)</h3>
+                <p>Combo 2 unidades</p>
+                <p class="preco-promocional">R$ 33,84 <span class="desconto">-6%</span></p>
+                <p class="preco-normal">R$ 18,00 / unidade</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+                <!-- Produto 9 -->
+                <div class="card-produto"
+                    data-nome="Geleia de Mirtilo (250g)"
+                    data-descricao="Combo 2 unidades"
+                    data-preco="R$ 22,00"
+                    data-desconto="-8%"
+                    data-imagem="imagens/mirtilo.png">
+                <img src="Imagens/tudo/imagens geleias/9.jpg" alt="Geleia de Mirtilo">
+                <h3>Geleia de Mirtilo (250g)</h3>
+                <p>Combo 2 unidades</p>
+                <p class="preco-promocional">R$ 40,48 <span class="desconto">-8%</span></p>
+                <p class="preco-normal">R$ 22,00 / unidade</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+                <!-- Produto 10 -->
+                <div class="card-produto"
+                    data-nome="Geleia de Maçã com Canela (250g)"
+                    data-descricao="Combo 2 unidades"
+                    data-preco="R$ 15,00"
+                    data-desconto="-7%"
+                    data-imagem="imagens/maca.png">
+                <img src="Imagens/tudo/imagens geleias/10.jpg" alt="Geleia de Maçã com Canela">
+                <h3>Geleia de Maçã com Canela (250g)</h3>
+                <p>Combo 2 unidades</p>
+                <p class="preco-promocional">R$ 27,90 <span class="desconto">-7%</span></p>
+                <p class="preco-normal">R$ 15,00 / unidade</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+            </div>
+        </div>
+        </section>
+        
+        <!-- ============================
+        SEÇÃO DE QUEIJOS
+        ============================ -->
+        <section class="categoria categoria-queijos">
+        
+        <!-- Elemento decorativo -->
+        <div class="decorativo">
+            <img src="Imagens/tudo/imagens categorias/categoria-2.png" alt="Categoria 02">
+        </div>
+
+        <!-- Cabeçalho -->
+        <div class="cabecalho-categoria">
+            <div class="info">
+                <h2>Queijos</h2>
+                <p class="descricao">Cremosos, maturados e picantes</p>
+            </div>
+
+            <!-- Controles do carrossel -->
+            <div class="controles">
+                <button class="btn-prev" id="btnPrevQueijos"><i class="fas fa-arrow-left"></i></button>
+                <button class="btn-next" id="btnNextQueijos"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+
+        <!-- Faixa do carrossel -->
+        <div class="carrossel-viewport">
+            <div class="carrossel-track" id="trackQueijos">
+                <!-- Produto 1 -->
+                <div class="card-produto"
+                    data-nome="Queijo Artesanal Curado Tipo Serrano (Peça 500g)"
+                    data-descricao="Preço por Kg"
+                    data-preco="R$ 78,00"
+                    data-desconto="-5%"
+                    data-imagem="Imagens/tudo/imagens queijos/1.png">
+                <img src="Imagens/tudo/imagens queijos/1.png" alt="Queijo Artesanal Curado Tipo Serrano">
+                <h3>Queijo Artesanal Curado Tipo Serrano (Peça 500g)</h3>
+                <p>Preço por Kg</p>
+                <p class="preco-promocional">R$ 78,00 <span class="desconto">-5%</span></p>
+                <p class="preco-normal">R$ 82,00 / Kg</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="card-produto"
+                    data-nome="Queijo Parmesão Tipo Grana (Pedaço 200g)"
+                    data-descricao="ou R$ 37,00 / cada"
+                    data-preco="R$ 31,90"
+                    data-desconto="-14%"
+                    data-imagem="Imagens/tudo/imagens queijos/2.png">
+                <img src="Imagens/tudo/imagens queijos/2.png"alt="Queijo Parmesão Tipo Grana">
+                <h3>Queijo Parmesão Tipo Grana (Pedaço 200g)</h3>
+                <p class="preco-promocional">R$ 31,90 <span class="desconto">-14%</span></p>
+                <p class="preco-normal">ou R$ 37,00 / cada</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="card-produto"
+                    data-nome="Queijo Camembert Tipo Francês 200g"
+                    data-descricao="A partir de 3 unid. ou R$ 44,50 / cada"
+                    data-preco="R$ 39,90"
+                    data-desconto="-10%"
+                    data-imagem="Imagens/tudo/imagens queijos/3.png">
+                <img src="Imagens/tudo/imagens queijos/3.png" alt="Queijo Camembert Tipo Francês">
+                <h3>Queijo Camembert Tipo Francês 200g</h3>
+                <p>A partir de 3 unid.</p>
+                <p class="preco-promocional">R$ 39,90 <span class="desconto">-10%</span></p>
+                <p class="preco-normal">ou R$ 44,50 / cada</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="card-produto novidade"
+                    data-nome="Queijo Gorgonzola Picante (Fatia 150g)"
+                    data-descricao="Acompanha Pão Caseiro! ou R$ 21,50 / cada"
+                    data-preco="R$ 18,50"
+                    data-imagem="Imagens/tudo/imagens queijos/4.png">
+                <img src="Imagens/tudo/imagens queijos/4.png" alt="Queijo Gorgonzola Picante">
+                <h3>Queijo Gorgonzola Picante (Fatia 150g)</h3>
+                <p>Acompanha Pão Caseiro!</p>
+                <p class="preco-promocional">R$ 18,50</p>
+                <p class="preco-normal">ou R$ 21,50 / cada</p>
+                <span class="tag-novidade">NOVIDADE</span>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+                <!-- Produto 5 -->
+                <div class="card-produto"
+                    data-nome="Queijo Canastra Artesanal Meia Cura (Peça 700g)"
+                    data-descricao="Peça média ~700g"
+                    data-preco="R$ 49,00"
+                    data-imagem="Imagens/tudo/imagens queijos/canastra.png">
+                <img src="Imagens/tudo/imagens queijos/5.jpg" alt="Queijo Canastra Artesanal Meia Cura">
+                <h3>Queijo Canastra Artesanal Meia Cura (Peça 700g)</h3>
+                <p>Peça média ~700g</p>
+                <p class="preco-promocional">R$ 49,00</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 6 -->
+                <div class="card-produto"
+                    data-nome="Queijo Colonial Serrano Tradicional (Peça 450g)"
+                    data-descricao="A partir de 3 unid. ou R$ 42,00 / cada"
+                    data-preco="R$ 38,00"
+                    data-desconto="-10%"
+                    data-imagem="imagens/colonial.png">
+                <img src="Imagens/tudo/imagens queijos/6.jpg" alt="Queijo Colonial Serrano Tradicional">
+                <h3>Queijo Colonial Serrano Tradicional (Peça 450g)</h3>
+                <p>A partir de 3 unid.</p>
+                <p class="preco-promocional">R$ 38,00 <span class="desconto">-10%</span></p>
+                <p class="preco-normal">ou R$ 42,00 / cada</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 7 -->
+                <div class="card-produto"
+                    data-nome="Queijo Parmesão Artesanal Tipo Italiano (Peça 300g)"
+                    data-descricao="Preço por Kg: R$ 120,00 / Kg"
+                    data-preco="R$ 36,00"
+                    data-imagem="imagens/parmesao.png">
+                <img src="Imagens/tudo/imagens queijos/7.jpg" alt="Queijo Parmesão Artesanal Tipo Italiano">
+                <h3>Queijo Parmesão Artesanal Tipo Italiano (Peça 300g)</h3>
+                <p>Preço por Kg: R$ 120,00 / Kg</p>
+                <p class="preco-promocional">aprox. R$ 36,00</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 8 -->
+                <div class="card-produto"
+                    data-nome="Queijo Gouda Artesanal Maturado (Peça 600g)"
+                    data-descricao="Leve 2 por R$ 102,00 ou R$ 56,00 / cada"
+                    data-preco="R$ 51,00"
+                    data-desconto="-9%"
+                    data-imagem="imagens/gouda.png">
+                <img src="Imagens/tudo/imagens queijos/8.jpg" alt="Queijo Gouda Artesanal Maturado">
+                <h3>Queijo Gouda Artesanal Maturado (Peça 600g)</h3>
+                <p>Leve 2 unid.</p>
+                <p class="preco-promocional">R$ 51,00 <span class="desconto">-9%</span></p>
+                <p class="preco-normal">ou R$ 56,00 / cada</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 9 -->
+                <div class="card-produto"
+                    data-nome="Queijo Coalho Artesanal Defumado (Peça 400g)"
+                    data-descricao="A partir de 5 unid. ou R$ 32,00 / cada"
+                    data-preco="R$ 28,00"
+                    data-desconto="-12%"
+                    data-imagem="imagens/coalho.png">
+                <img src="Imagens/tudo/imagens queijos/9.jpg" alt="Queijo Coalho Artesanal Defumado">
+                <h3>Queijo Coalho Artesanal Defumado (Peça 400g)</h3>
+                <p>A partir de 5 unid.</p>
+                <p class="preco-promocional">R$ 28,00 <span class="desconto">-12%</span></p>
+                <p class="preco-normal">ou R$ 32,00 / cada</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 10 -->
+                <div class="card-produto"
+                    data-nome="Queijo Brie Artesanal Cremoso (Peça 260g)"
+                    data-descricao="A partir de 2 unid. ou R$ 46,00 / cada"
+                    data-preco="R$ 42,00"
+                    data-desconto="-9%"
+                    data-imagem="imagens/brie.png">
+                <img src="Imagens/tudo/imagens queijos/10.jpg" alt="Queijo Brie Artesanal Cremoso">
+                <h3>Queijo Brie Artesanal Cremoso (Peça 260g)</h3>
+                <p>A partir de 2 unid.</p>
+                <p class="preco-promocional">R$ 42,00 <span class="desconto">-9%</span></p>
+                <p class="preco-normal">ou R$ 46,00 / cada</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+            </div>
+        </div>
+        </section>
+        <!-- ============================
+        SEÇÃO DE FRUTAS
+        ============================ -->
+        <section class="categoria categoria-frutas">
+        
+        <!-- Elemento decorativo -->
+        <div class="decorativo">
+            <img src="Imagens/tudo/imagens categorias/categoria-3.png" alt="Categoria 03">
+        </div>
+
+        <!-- Cabeçalho com título + setas -->
+        <div class="cabecalho-categoria">
+            <div class="info">
+                <h2>Frutas</h2>
+                <p class="descricao">Naturais, frescas e suculentas</p>
+            </div>
+
+            <div class="controles">
+                <button class="btn-prev" id="btnPrevFrutas"><i class="fas fa-arrow-left"></i></button>
+                <button class="btn-next" id="btnNextFrutas"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+
+        <!-- Faixa do carrossel -->
+        <div class="carrossel-viewport">
+            <div class="carrossel-track" id="trackFrutas">
+                <!-- Produto 1 -->
+                <div class="card-produto"
+                    data-nome="Banana Prata Madura (Kg)"
+                    data-descricao="A partir de 3 kg"
+                    data-preco="R$ 5,99"
+                    data-desconto="-15%"
+                    data-imagem="Imagens/tudo/imagens frutas/1.png">
+                <img src="Imagens/tudo/imagens frutas/1.png" alt="Banana Prata Madura">
+                <h3>Banana Prata Madura (Kg)</h3>
+                <p>A partir de 3 kg</p>
+                <p class="preco-promocional">R$ 5,99 <span class="desconto">-15%</span></p>
+                <p class="preco-normal">R$ 6,99 / Kg</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="card-produto"
+                    data-nome="Kiwi Fresco e Agridoce (Kg)"
+                    data-descricao="A partir de 500g ou R$ 14,99 / Kg"
+                    data-preco="R$ 12,90"
+                    data-desconto="-13%"
+                    data-imagem="Imagens/tudo/imagens frutas/2.png">
+                <img src="Imagens/tudo/imagens frutas/2.png" alt="Kiwi Fresco e Agridoce">
+                <h3>Kiwi Fresco e Agridoce (Kg)</h3>
+                <p>A partir de 500g</p>
+                <p class="preco-promocional">R$ 12,90 <span class="desconto">-13%</span></p>
+                <p class="preco-normal">ou R$ 14,99 / Kg</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="card-produto"
+                    data-nome="Morango Fresco Extra (Caixa 300g)"
+                    data-descricao="A partir de 3 unid. ou R$ 10,99 / cada"
+                    data-preco="R$ 9,90"
+                    data-desconto="-10%"
+                    data-imagem="Imagens/tudo/imagens frutas/3.png">
+                <img src="Imagens/tudo/imagens frutas/3.png" alt="Morango Fresco Extra">
+                <h3>Morango Fresco Extra (Caixa 300g)</h3>
+                <p>A partir de 3 unid.</p>
+                <p class="preco-promocional">R$ 9,90 <span class="desconto">-10%</span></p>
+                <p class="preco-normal">ou R$ 10,99 / cada</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="card-produto"
+                    data-nome="Maçã Fuji Crocante (Kg)"
+                    data-descricao="A partir de 500g ou R$ 9,99 / Kg"
+                    data-preco="R$ 8,49"
+                    data-imagem="Imagens/tudo/imagens frutas/4.png">
+                <img src="Imagens/tudo/imagens frutas/4.png" alt="Maçã Fuji Crocante">
+                <h3>Maçã Fuji Crocante (Kg)</h3>
+                <p>A partir de 500g</p>
+                <p class="preco-promocional">R$ 8,49</p>
+                <p class="preco-normal">ou R$ 9,99 / Kg</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+                <!-- Produto 5 -->
+                <div class="card-produto"
+                    data-nome="Maçã Gala (Kg)"
+                    data-descricao="A partir de 2 Kg ou R$ 8,49 / Kg"
+                    data-preco="R$ 7,49"
+                    data-desconto="-12%"
+                    data-imagem="imagens/maca-gala.png">
+                <img src="Imagens/tudo/imagens frutas/5.jpg" alt="Maçã Gala">
+                <h3>Maçã Gala (Kg)</h3>
+                <p>A partir de 2 Kg</p>
+                <p class="preco-promocional">R$ 7,49 <span class="desconto">-12%</span></p>
+                <p class="preco-normal">ou R$ 8,49 / Kg</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 6 -->
+                <div class="card-produto"
+                    data-nome="Laranja Pera (Kg)"
+                    data-descricao="A partir de 3 Kg ou R$ 3,99 / Kg"
+                    data-preco="R$ 3,29"
+                    data-desconto="-18%"
+                    data-imagem="imagens/laranja-pera.png">
+                <img src="Imagens/tudo/imagens frutas/6.jpg" alt="Laranja Pera">
+                <h3>Laranja Pera (Kg)</h3>
+                <p>A partir de 3 Kg</p>
+                <p class="preco-promocional">R$ 3,29 <span class="desconto">-18%</span></p>
+                <p class="preco-normal">ou R$ 3,99 / Kg</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 7 -->
+                <div class="card-produto"
+                    data-nome="Uva Thompson (500g)"
+                    data-descricao="A partir de 500g ou R$ 9,99 / 500g"
+                    data-preco="R$ 8,99"
+                    data-desconto="-10%"
+                    data-imagem="imagens/uva-thompson.png">
+                <img src="Imagens/tudo/imagens frutas/7.jpg" alt="Uva Thompson">
+                <h3>Uva Thompson (500g)</h3>
+                <p>A partir de 500g</p>
+                <p class="preco-promocional">R$ 8,99 <span class="desconto">-10%</span></p>
+                <p class="preco-normal">ou R$ 9,99 / 500g</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 8 -->
+                <div class="card-produto"
+                    data-nome="Abacaxi Pérola (Unidade)"
+                    data-descricao="A partir de 1 un ou R$ 5,99 / Unidade"
+                    data-preco="R$ 5,49"
+                    data-desconto="-8%"
+                    data-imagem="imagens/abacaxi.png">
+                <img src="Imagens/tudo/imagens frutas/8.jpg" alt="Abacaxi Pérola">
+                <h3>Abacaxi Pérola (Unidade)</h3>
+                <p>A partir de 1 un</p>
+                <p class="preco-promocional">R$ 5,49 <span class="desconto">-8%</span></p>
+                <p class="preco-normal">ou R$ 5,99 / Unidade</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 9 -->
+                <div class="card-produto"
+                    data-nome="Mamão Formosa (Kg)"
+                    data-descricao="A partir de 1 Kg ou R$ 5,29 / Kg"
+                    data-preco="R$ 4,79"
+                    data-desconto="-10%"
+                    data-imagem="imagens/mamao-formosa.png">
+                <img src="Imagens/tudo/imagens frutas/9.jpg" alt="Mamão Formosa">
+                <h3>Mamão Formosa (Kg)</h3>
+                <p>A partir de 1 Kg</p>
+                <p class="preco-promocional">R$ 4,79 <span class="desconto">-10%</span></p>
+                <p class="preco-normal">ou R$ 5,29 / Kg</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+
+                <!-- Produto 10 -->
+                <div class="card-produto"
+                    data-nome="Limão Taiti (Kg)"
+                    data-descricao="A partir de 1 Kg"
+                    data-preco="R$ 3,99"
+                    data-imagem="imagens/limao-taiti.png">
+                <img src="Imagens/tudo/imagens frutas/10.jpg" alt="Limão Taiti">
+                <h3>Limão Taiti (Kg)</h3>
+                <p>A partir de 1 Kg</p>
+                <p class="preco-normal">R$ 3,99 / Kg</p>
+                <div class="container-acoes">
+                    <button class="btn-favorito" title="Favoritar">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <a href="#" class="btn-carrinho" title="Adicionar ao carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                </div>
+            </div>
+        </div>
+        </section>
+    </main>
+    <footer class="rodape">
+        <div class="rodape-contato">
+            <strong>Sabor da Terra</strong>
+            <p>(34) 98378-7346<br>
+            <a href="mailto:SaborDaTerra@gmail.com">SaborDaTerra@gmail.com</a></p>
+        </div>
+
+        <div class="rodape-politicas">
+            <ul>
+            <li><a href="privacidade.html">Política de Privacidade</a></li>
+            <li><a href="acessibilidade.html">Declaração de acessibilidade</a></li>
+            <li><a href="termos.html">Termos e Condições</a></li>
+            <li><a href="reembolso.html">Política de Reembolso</a></li>
+            <li><a href="envio.html">Política de Envio</a></li>
+            </ul>
+        </div>
+
+        <div class="rodape-direitos">
+            <p>© 2025 Sabor-da-Terra. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+
+    <aside class="sidebar" id="favoritesSidebar">
+        <div class="header-favoritos">
+            <h3><i class="fas fa-heart"></i> Meus Favoritos</h3>
+            <button id="closeSidebar" title="Fechar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul id="favoritesList"></ul>
+    </aside>
+
+    
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>

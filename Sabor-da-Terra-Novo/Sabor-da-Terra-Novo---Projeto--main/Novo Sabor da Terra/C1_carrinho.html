@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor da Terra - Carrinho</title>
+    <link rel="stylesheet" href="carrinho.css">
+</head>
+<body>
+    <header class="cabecalho-principal">
+        <div class="conteudo-cabecalho">
+            <div class="icone-voltar"><a href="produtos.html">🡠</a></div>
+            <img src="Imagens/tudo/logo/logo-removebg-preview.png" alt="Sabor da Terra" class="logotipo">
+            <div class="icone-carrinho">🛒</div>
+        </div>
+    </header>
+
+    <main class="recipiente">
+        <div class="cabecalho-checkout">
+            <h1 class="titulo-pagina">Seu Carrinho:</h1>
+            <div class="indicador-etapas">
+                <div class="etapa ativa">
+                    <span class="rotulo-etapa">Carrinho</span>
+                    <div class="icone-etapa">1 🛒</div>
+                </div>
+                <div class="linha-etapa"></div>
+                <div class="etapa">
+                    <span class="rotulo-etapa">Dados Pessoais</span>
+                    <div class="icone-etapa">2 👤</div>
+                </div>
+                <div class="linha-etapa"></div>
+                <div class="etapa">
+                    <span class="rotulo-etapa">Entrega</span>
+                    <div class="icone-etapa">3 🚚</div>
+                </div>
+                <div class="linha-etapa"></div>
+                <div class="etapa">
+                    <span class="rotulo-etapa">Pagamento</span>
+                    <div class="icone-etapa">4 💳</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="layout-principal">
+            <section class="container-produtos">
+                <div class="tabela-produtos">
+                    <div class="cabecalho-tabela">
+                        <div></div> 
+                        <div></div> 
+                        <div>Preço</div>
+                        <div>Quantidade</div>
+                        <div>Total</div>
+                    </div>
+
+                    <div class="linha-produto" data-preco-unitario="10.99" data-preco-promocional="9.90" data-quantidade-promocao="3">
+                        <input type="checkbox" class="checkbox-produto" checked>
+                        <div class="informacoes-produto">
+                            <img src="Imagens/tudo/imagens frutas/3.png" alt="Morango" class="imagem-produto">
+                            <div>
+                                <h3 class="nome-produto">Morango Fresco Extra</h3>
+                                <p class="descricao-produto">(Caixa 300g)</p>
+                            </div>
+                        </div>
+                        <div class="coluna-preco">
+                            <small class="texto-pequeno">A partir de 3 unid.</small>
+                            <span class="preco-destaque">R$ 9,90</span>
+                            <small class="texto-pequeno">ou R$ 10,99 / cada</small>
+                        </div>
+                        <div class="coluna-quantidade">
+                            <div class="seletor-quantidade">
+                                <button class="botao-quantidade btn-diminuir">-</button>
+                                <span class="valor-quantidade">1</span>
+                                <button class="botao-quantidade btn-aumentar">+</button>
+                            </div>
+                        </div>
+                        <div class="coluna-total">R$ 10,99</div>
+                    </div>
+
+                    <div class="linha-produto" data-preco-unitario="33.99" data-preco-promocional="28.90" data-quantidade-promocao="3">
+                        <input type="checkbox" class="checkbox-produto" checked>
+                        <div class="informacoes-produto">
+                            <img src="Imagens/tudo/imagens geleias/1.png" alt="Geleia Amora" class="imagem-produto">
+                            <div>
+                                <h3 class="nome-produto">Geleia Orgânica de Amora Silvestre 280g</h3>
+                            </div>
+                        </div>
+                        <div class="coluna-preco">
+                            <small class="texto-pequeno">A partir de 3 unid.</small>
+                            <span class="preco-destaque">R$ 28,90</span>
+                            <small class="texto-pequeno">ou R$ 33,99 / cada</small>
+                        </div>
+                        <div class="coluna-quantidade">
+                            <div class="seletor-quantidade">
+                                <button class="botao-quantidade btn-diminuir">-</button>
+                                <span class="valor-quantidade">1</span>
+                                <button class="botao-quantidade btn-aumentar">+</button>
+                            </div>
+                        </div>
+                        <div class="coluna-total">R$ 33,99</div>
+                    </div>
+
+                    <div class="linha-produto" data-preco-unitario="14.99" data-preco-promocional="12.90" data-quantidade-promocao="2">
+                        <input type="checkbox" class="checkbox-produto" checked>
+                        <div class="informacoes-produto">
+                            <img src="Imagens/tudo/imagens frutas/2.png" alt="Kiwi" class="imagem-produto">
+                            <div>
+                                <h3 class="nome-produto">Kiwi Fresco e Agridoce (Kg)</h3>
+                            </div>
+                        </div>
+                        <div class="coluna-preco">
+                            <small class="texto-pequeno">A partir de 2 unid.</small>
+                            <span class="preco-destaque">R$ 12,90</span>
+                            <small class="texto-pequeno">ou R$ 14,99 / cada</small>
+                        </div>
+                        <div class="coluna-quantidade">
+                            <div class="seletor-quantidade">
+                                <button class="botao-quantidade btn-diminuir">-</button>
+                                <span class="valor-quantidade">1</span>
+                                <button class="botao-quantidade btn-aumentar">+</button>
+                            </div>
+                        </div>
+                        <div class="coluna-total">R$ 14,99</div>
+                    </div>
+
+                    <div class="linha-produto" data-preco-unitario="44.50" data-preco-promocional="39.90" data-quantidade-promocao="2">
+                        <input type="checkbox" class="checkbox-produto" checked>
+                        <div class="informacoes-produto">
+                            <img src="Imagens/tudo/imagens queijos/3.png" alt="Queijo" class="imagem-produto">
+                            <div>
+                                <h3 class="nome-produto">Queijo Camembert Tipo Francês 200g</h3>
+                            </div>
+                        </div>
+                        <div class="coluna-preco">
+                            <small class="texto-pequeno">A partir de 2 unid.</small>
+                            <span class="preco-destaque">R$ 39,90</span>
+                            <small class="texto-pequeno">ou R$ 44,50 / cada</small>
+                        </div>
+                        <div class="coluna-quantidade">
+                            <div class="seletor-quantidade">
+                                <button class="botao-quantidade btn-diminuir">-</button>
+                                <span class="valor-quantidade">1</span>
+                                <button class="botao-quantidade btn-aumentar">+</button>
+                            </div>
+                        </div>
+                        <div class="coluna-total">R$ 44,50</div>
+                    </div>
+
+                    <div class="linha-produto" data-preco-unitario="23.90" data-preco-promocional="21.50" data-quantidade-promocao="3">
+                        <input type="checkbox" class="checkbox-produto" checked>
+                        <div class="informacoes-produto">
+                            <img src="Imagens/tudo/imagens geleias/4.png" alt="Geleia Laranja" class="imagem-produto">
+                            <div>
+                                <h3 class="nome-produto">Geleia Artesanal de Laranja com Raspas 240g</h3>
+                            </div>
+                        </div>
+                        <div class="coluna-preco">
+                            <small class="texto-pequeno">A partir de 3 unid.</small>
+                            <span class="preco-destaque">R$ 21,50</span>
+                            <small class="texto-pequeno">ou R$ 23,90 / cada</small>
+                        </div>
+                        <div class="coluna-quantidade">
+                            <div class="seletor-quantidade">
+                                <button class="botao-quantidade btn-diminuir">-</button>
+                                <span class="valor-quantidade">1</span>
+                                <button class="botao-quantidade btn-aumentar">+</button>
+                            </div>
+                        </div>
+                        <div class="coluna-total">R$ 23,90</div>
+                    </div>
+                </div>
+
+                <div class="container-excluir">
+                    <button class="botao-excluir">Desselecionar Todos</button>
+                </div>
+            </section>
+
+            <aside class="barra-lateral">
+                <div class="cartao-informacao alerta">
+                    <div class="circulo-icone vermelho">!</div>
+                    <p>Produtos que precisam ser pesados podem ter variação de preço final do seu pedido.</p>
+                </div>
+
+                <div class="cartao-informacao cartao-sucesso">
+                    <div class="conteudo-valor-minimo">
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                            <div class="circulo-icone verde">✓</div>
+                            <p><strong class="texto-status-minimo">Valor mínimo atingido!</strong></p>
+                        </div>
+                        <div class="barra-progresso">
+                            <div class="preenchimento-barra"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cartao-resumo">
+                    <h3>Resumo da sua compra</h3>
+                    <div class="linha-resumo">
+                        <span>Subtotal</span>
+                        <span class="valor-subtotal">R$ 0,00</span>
+                    </div>
+                    <div class="linha-resumo">
+                        <span>Entrega</span>
+                        <span>R$ 7,00</span>
+                    </div>
+                    <div class="linha-resumo borda-inferior">
+                        <span>Taxa de Serviço</span>
+                        <span>R$ 13,00</span>
+                    </div>
+                    <div class="total-resumo">
+                        <span>Total</span>
+                        <span class="valor-total">R$ 0,00</span>
+                    </div>
+                </div>
+
+                <button class="botao-continuar">Continuar</button>
+            </aside>
+        </div>
+    </main>
+    <footer class="rodape">
+        <div class="rodape-contato">
+            <strong>Sabor da Terra</strong>
+            <p>(34) 98378-7346<br>
+            <a href="mailto:SaborDaTerra@gmail.com">SaborDaTerra@gmail.com</a></p>
+        </div>
+
+        <div class="rodape-politicas">
+            <ul>
+            <li><a href="privacidade.html">Política de Privacidade</a></li>
+            <li><a href="acessibilidade.html">Declaração de acessibilidade</a></li>
+            <li><a href="termos.html">Termos e Condições</a></li>
+            <li><a href="reembolso.html">Política de Reembolso</a></li>
+            <li><a href="envio.html">Política de Envio</a></li>
+            </ul>
+        </div>
+
+        <div class="rodape-direitos">
+            <p>© 2025 Sabor-da-Terra. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
